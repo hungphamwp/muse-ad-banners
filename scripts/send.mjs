@@ -1,0 +1,12 @@
+const [,, text] = process.argv;
+const tabs = await (await fetch(`http://127.0.0.1:${process.env.CDP_PORT||9222}/json`)).json();
+const t = (process.env.MUSE_TAB ? tabs.find(x=>x.id===process.env.MUSE_TAB) : tabs.find(x => x.type === "page" && x.url.includes("muse.ai")));
+const ws = new WebSocket(t.webSocketDebuggerUrl);
+await new Promise(r => ws.onopen = r);
+let id = 0; const call = (method, params={}) => new Promise(res => { const i=++id; ws.addEventListener('message', e => { const m = JSON.parse(e.data); if (m.id===i) res(m); }); ws.send(JSON.stringify({id:i, method, params})); });
+const f = await call('Runtime.evaluate', {expression:`(()=>{const el=document.querySelector('textarea,[contenteditable=true]');if(!el)return 'no box';el.focus();return el.tagName})()`, returnByValue:true});
+console.log('focus', f.result.result.value);
+await call('Input.insertText', {text});
+await new Promise(r=>setTimeout(r,500));
+for (const type of ['keyDown','keyUp']) await call('Input.dispatchKeyEvent', {type, key:'Enter', code:'Enter', windowsVirtualKeyCode:13, nativeVirtualKeyCode:13, text: type==='keyDown'?'\r':undefined});
+console.log('sent'); ws.close();

@@ -1,0 +1,9 @@
+[
+  { "image": "1", "type": "offer", "line1": "HỖ TRỢ GIÁ", "small": "LÊN ĐẾN", "big": "50%", "sub": "Thiết kế website & giải pháp AI" },
+  { "image": "2", "type": "screenshot", "keyword": "CHUYÊN NGHIỆP", "sub": "Thiết kế website, landing page",
+    "screenshot": "assets/website.png", "url": "yourbrand.com",
+    "box": { "left": 450, "top": 430, "width": 590, "rotate": -1.5 } },
+  { "image": "3", "type": "feature", "keyword": "TỰ ĐỘNG", "sub": "Chatbot AI chăm khách 24/7" },
+  { "image": "4", "type": "feature", "keyword": "TĂNG TRƯỞNG", "sub": "SEO đưa website lên top Google" },
+  { "image": "5", "type": "feature", "keyword": "AN TÂM", "sub": "Chăm sóc & bảo mật website" }
+]

@@ -1,0 +1,16 @@
+Hãy viết bằng tiếng Việt có dấu 1 bài đăng Facebook cá nhân để đăng kèm bộ <SỐ> ảnh banner: <liệt kê nội dung từng ảnh>.
+
+Người đăng: <tên>, chủ <thương hiệu> (<website>), Zalo <số>. <số liệu THẬT: số dự án, số khách...>. <ưu đãi THẬT, ghi rõ điều kiện>.
+
+PHONG CÁCH BẮT BUỘC:
+- Người đăng xưng "em", gọi người đọc là "anh chị". Không dùng "mình", "tôi", "bạn".
+- Mở bài bằng một tình huống thật: "Dạo này có mấy anh chị ... hay hỏi em:" rồi trích câu hỏi trong ngoặc kép. Không mở bằng khẩu hiệu.
+- Câu đầy đủ, giọng giải thích nhẹ nhàng như chia sẻ kinh nghiệm. Có 1 cảnh tưởng tượng cụ thể.
+- Đoạn ngắn 1-3 câu, dễ đọc trên điện thoại. 5-7 icon cho cả bài, không đặt icon đầu mọi câu.
+- Lồng các dịch vụ tự nhiên trong mạch chuyện, không gạch đầu dòng kiểu quảng cáo, không in đậm.
+- Cuối bài nhắc nhẹ ưu đãi và "anh chị cần tư vấn thì nhắn em qua Zalo <số> hoặc xem thêm ở <website>".
+- Số lượng luôn viết bằng chữ số (3 gói, 5 dịch vụ).
+- Không khẩu hiệu đối xứng kiểu "A giúp X. B giữ Y.", không câu cụt nhịp đều, không hứa hẹn kiểu "cam kết top 1", không bịa số liệu.
+- Dài khoảng 180-250 chữ. Thêm 3-4 hashtag ở cuối.
+
+Chỉ trả về đúng bài viết hoàn chỉnh, không giải thích gì thêm.

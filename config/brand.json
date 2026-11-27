@@ -1,0 +1,7 @@
+{
+  "logo": "assets/logo.png",
+  "website": "yourbrand.com",
+  "cta": "NHẬN TƯ VẤN NGAY",
+  "colors": { "primary": "#2F55E6", "accent": "#8A3FFC", "ink": "#13207A", "highlight": "#FFD83A" },
+  "font": "Montserrat"
+}

@@ -1,0 +1,6 @@
+# tên-ảnh | mô tả cảnh (mỗi dòng 1 tấm; dòng bắt đầu bằng # bị bỏ qua)
+1 | Scene: the robot mascot cheerfully pops out of an open glossy gift box with a blue-violet ribbon, confetti and small floating 3D stars and coins around it, celebrating a special offer.
+2 | Scene: the robot mascot stands at the LEFT side of the frame (left third, lower half) pointing to the right with one hand and holding a small smartphone in the other; the center and right of the lower half is open soft sky with clouds.
+3 | Scene: the robot mascot sits happily at a small floating cloud desk with a glossy laptop, surrounded by floating blank glossy 3D chat bubbles (empty, no text inside) and small heart and lightning icons.
+4 | Make the subject larger, spanning roughly 36% to 80% of the height. Scene: the robot mascot stands on top of a glossy 3D rising bar chart of blue and violet bars with a curved upward arrow, holding a large magnifying glass, a small rocket flying upward beside it.
+5 | Scene: the robot mascot holds a large glossy blue-violet 3D shield with a check mark, beside a floating blank browser window, a small padlock and a cloud backup icon floating nearby, calm protective mood.
